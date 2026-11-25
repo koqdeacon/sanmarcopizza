@@ -99,12 +99,14 @@
         show('failed');
       }
 
-      if (!params.get('u') || !params.get('t') || (kind !== 'order' && kind !== 'event')) {
+      if (!params.get('u') || !params.get('t') || (kind !== 'order' && kind !== 'event' && kind !== 'news')) {
         fail('Der Link ist unvollständig.');
         return;
       }
       document.getElementById('what').textContent = kind === 'order'
         ? 'Du bekommst dann keine Bestellbestätigungen und Abholzeit-Änderungen mehr per E-Mail. Push-Mitteilungen in der App bleiben, wie sie sind.'
+        : kind === 'news'
+        ? 'Du bekommst dann keine E-Mails mehr, wenn deine Pizzeria Neuigkeiten veröffentlicht. Push-Mitteilungen in der App bleiben, wie sie sind.'
         : 'Du bekommst dann keine E-Mails mehr, wenn deine Pizzeria einen neuen Pizza-Tag oder Backtag ankündigt. Push-Mitteilungen in der App bleiben, wie sie sind.';
 
       var btn = document.getElementById('btn');
