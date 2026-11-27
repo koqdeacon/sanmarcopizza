@@ -1,95 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support – San Marco Pizza</title>
-  <meta name="description" content="Support for the San Marco Pizza app.">
+  <meta name="description" content="Hilfe zur San Marco Pizza App und Web-App. / Help with the San Marco Pizza app and web app.">
   <meta name="theme-color" content="#C8402F">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
-  <style>
-    :root {
-      --cream: #F5EFE0;
-      --ink: #2b2620;
-      --muted: #6f6555;
-      --tomato: #C8402F;
-      --tomato-dark: #A32D20;
-      --basil: #4C7A34;
-      --card: #fffdf8;
-      --line: #e7ddc8;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--cream);
-      color: var(--ink);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 640px; margin: 0 auto; padding: 48px 20px 64px; }
-    header { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; }
-    .logo { font-size: 26px; }
-    .brand { font-size: 15px; font-weight: 700; letter-spacing: .3px; color: var(--basil); text-transform: uppercase; }
-    h1 { font-size: clamp(26px, 5vw, 34px); margin-bottom: 6px; }
-    .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 28px; }
-    .card {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 14px; padding: 22px; margin-bottom: 28px;
-    }
-    .card h2 { font-size: 19px; margin-bottom: 10px; }
-    .card p { font-size: 16px; }
-    .card p.note { font-size: 14px; color: var(--muted); margin-top: 4px; }
-    h2 { font-size: 19px; margin-bottom: 14px; }
-    .faq { margin-bottom: 28px; }
-    .faq-item { margin-bottom: 16px; }
-    .faq-item h3 { font-size: 16px; margin-bottom: 4px; }
-    .faq-item p { font-size: 15px; color: var(--muted); }
-    a { color: var(--tomato-dark); }
-    footer {
-      margin-top: 8px; padding-top: 20px; border-top: 1px solid var(--line);
-      font-size: 14px; color: var(--muted);
-    }
-    footer a { color: var(--tomato-dark); text-decoration: none; margin-right: 16px; }
-    footer a:hover { text-decoration: underline; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <span class="logo" aria-hidden="true">🍕</span>
-      <span class="brand">San Marco Pizza</span>
-    </header>
+  <header>
+    <span class="logo" aria-hidden="true">🍕</span>
+    <span class="brand"><a href="/">San Marco Pizza</a></span>
+    <a class="navlink" href="/" data-de="← Startseite" data-en="← Home">← Startseite</a>
+    <div class="langtoggle" role="group" aria-label="Language">
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
 
+  <main class="page">
+
+  <!-- =============================== DEUTSCH =============================== -->
+  <div data-body="de">
     <h1>Support</h1>
-    <p class="subtitle">Need help with the app or your order? We're happy to assist.</p>
+    <p class="intro">Hilfe bei der App oder deiner Bestellung? Wir helfen gern.</p>
+
+    <div class="card">
+      <h2>Kontakt</h2>
+      <p>E-Mail: <a href="mailto:sanmarcopizza@icloud.com">sanmarcopizza@icloud.com</a></p>
+      <p class="note">Wir antworten meist innerhalb weniger Tage. Fragen zu einer konkreten Bestellung (Abholzeit, Zutaten) beantwortet am schnellsten deine Pizzeria – Telefon und Adresse stehen in ihrem Profil in der App.</p>
+    </div>
+
+    <div class="faq">
+      <h2>Häufige Fragen</h2>
+
+      <h3>Brauche ich einen Code, um mich anzumelden?</h3>
+      <p>Nein, ein Konto kann jede:r anlegen. Einen Code oder die QR-Karte brauchst du nur, um einer bestimmten Pizzeria beizutreten und dort zu bestellen – frag deine Pizzeria danach.</p>
+
+      <h3>Ich habe kein iPhone. Kann ich trotzdem bestellen?</h3>
+      <p>Ja, im Browser unter <a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a> – auf jedem Handy, Tablet oder Computer, mit demselben Konto wie in der App. Dort zahlst du bar bei Abholung und bekommst Neuigkeiten per E-Mail.</p>
+
+      <h3>Wie storniere ich eine Bestellung?</h3>
+      <p>Öffne „Bestellungen" und storniere die Bestellung – bis zur Stornofrist, die beim Termin angezeigt wird. Eine Kartenzahlung wird automatisch erstattet.</p>
+
+      <h3>Ich bekomme keine Mitteilungen.</h3>
+      <p>Prüfe im Profil unter „Mitteilungen", ob die gewünschten Schalter an sind, und in den iOS-Einstellungen, ob Mitteilungen für die App erlaubt sind. Neuigkeiten kommen nur, wenn die Pizzeria beim Posten benachrichtigt und du sie nicht stummgeschaltet hast.</p>
+
+      <h3>Wie bekomme ich weniger E-Mails?</h3>
+      <p>Jede E-Mail hat unten einen Abmelde-Link. Oder stell im Profil einzeln ein, worüber du E-Mails bekommst.</p>
+
+      <h3>Ein Beitrag einer Pizzeria ist unangebracht.</h3>
+      <p>Öffne den Beitrag und tippe auf „Beitrag melden". Die Meldung geht an uns, nicht an die Pizzeria; wir prüfen sie innerhalb von 24 Stunden.</p>
+
+      <h3>Ich habe mein Passwort vergessen.</h3>
+      <p>Tippe auf dem Anmeldebildschirm auf „Passwort vergessen?" – du bekommst einen Link per E-Mail.</p>
+
+      <h3>Wie lösche ich mein Konto?</h3>
+      <p>In der App unter „Mein Profil → Konto löschen". Eine Kopie deiner Daten bekommst du vorher unter „Meine Daten herunterladen".</p>
+
+      <h3>Ich möchte selbst eine Pizzeria betreiben.</h3>
+      <p>Schön! Schreib uns kurz, wer du bist und was du backst – du bekommst einen Startcode. Mehr dazu in der <a href="anleitung.html#owner">Anleitung für Inhaber:innen</a>.</p>
+    </div>
+  </div>
+
+  <!-- =============================== ENGLISH =============================== -->
+  <div data-body="en" hidden>
+    <h1>Support</h1>
+    <p class="intro">Need help with the app or your order? We’re happy to help.</p>
 
     <div class="card">
       <h2>Contact</h2>
       <p>Email: <a href="mailto:sanmarcopizza@icloud.com">sanmarcopizza@icloud.com</a></p>
-      <p class="note">We usually reply within 5 business days.</p>
+      <p class="note">We usually reply within a few days. Questions about a specific order (pick-up time, ingredients) are answered fastest by your pizzeria – its phone and address are on its profile in the app.</p>
     </div>
 
     <div class="faq">
       <h2>Common questions</h2>
-      <div class="faq-item">
-        <h3>Do I need a promotional code to sign up?</h3>
-        <p>No — creating an account is open to everyone. A promo code (or QR card) is only needed to join a specific pizzeria and start ordering there — ask that shop for an active code.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How do I cancel an order?</h3>
-        <p>Open "My Orders" and swipe an upcoming order to cancel, before the cancellation deadline shown on the Pizza Day.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How do I delete my account?</h3>
-        <p>Go to My Profile → Delete My Account.</p>
-      </div>
-    </div>
 
-    <footer>
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms</a>
-    </footer>
+      <h3>Do I need a code to sign up?</h3>
+      <p>No, anyone can create an account. A code or QR card is only needed to join a specific pizzeria and order there – ask your pizzeria for one.</p>
+
+      <h3>I don’t have an iPhone. Can I still order?</h3>
+      <p>Yes, in your browser at <a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a> – on any phone, tablet or computer, with the same account as the app. There you pay cash on pick-up and get news by email.</p>
+
+      <h3>How do I cancel an order?</h3>
+      <p>Open “Orders” and cancel the order – until the cancellation deadline shown on the event. Card payments are refunded automatically.</p>
+
+      <h3>I’m not getting notifications.</h3>
+      <p>Check the switches under “Notifications” in your profile, and in the iOS Settings app that notifications are allowed for the app. News only arrives if the pizzeria chose to notify when posting and you haven’t muted it.</p>
+
+      <h3>How do I get fewer emails?</h3>
+      <p>Every email has an unsubscribe link at the bottom. Or choose in your profile which emails you get.</p>
+
+      <h3>A pizzeria’s post is inappropriate.</h3>
+      <p>Open the post and tap “Report Post”. The report goes to us, not to the pizzeria; we review it within 24 hours.</p>
+
+      <h3>I forgot my password.</h3>
+      <p>Tap “Forgot password?” on the sign-in screen – you’ll get a link by email.</p>
+
+      <h3>How do I delete my account?</h3>
+      <p>In the app under “My Profile → Delete Account”. Get a copy of your data first with “Download My Data”.</p>
+
+      <h3>I’d like to run my own pizzeria.</h3>
+      <p>Great! Write us a few lines about who you are and what you bake – you’ll get a start code. More in the <a href="anleitung.html#owner">owner guide</a>.</p>
+    </div>
   </div>
+
+  </main>
+
+  <footer>
+    <div>
+      <a href="/" data-de="Startseite" data-en="Home">Startseite</a>
+      <a href="privacy.html" data-de="Datenschutz" data-en="Privacy">Datenschutz</a>
+      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms">Nutzungsbedingungen</a>
+    </div>
+    <div class="copy">© <span id="y"></span> San Marco Pizza · Mittelfeld</div>
+  </footer>
+
+  <script src="lang.js"></script>
 </body>
 </html>

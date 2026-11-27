@@ -1,121 +1,243 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy – San Marco Pizza</title>
-  <meta name="description" content="Privacy Policy for the San Marco Pizza app.">
+  <title>Datenschutz / Privacy Policy – San Marco Pizza</title>
+  <meta name="description" content="Datenschutzerklärung der San Marco Pizza App und Web-App. / Privacy Policy for the San Marco Pizza app and web app.">
   <meta name="theme-color" content="#C8402F">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
-  <style>
-    :root {
-      --cream: #F5EFE0;
-      --ink: #2b2620;
-      --muted: #6f6555;
-      --tomato: #C8402F;
-      --tomato-dark: #A32D20;
-      --basil: #4C7A34;
-      --card: #fffdf8;
-      --line: #e7ddc8;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--cream);
-      color: var(--ink);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 680px; margin: 0 auto; padding: 48px 20px 64px; }
-    header { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; }
-    .logo { font-size: 26px; }
-    .brand { font-size: 15px; font-weight: 700; letter-spacing: .3px; color: var(--basil); text-transform: uppercase; }
-    h1 { font-size: clamp(26px, 5vw, 34px); margin-bottom: 6px; }
-    .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
-    .intro { font-size: 16px; margin-bottom: 32px; }
-    section { margin-bottom: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
-    section:first-of-type { border-top: none; padding-top: 0; }
-    h2 { font-size: 19px; margin-bottom: 10px; }
-    p, li { font-size: 16px; color: var(--ink); }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    a { color: var(--tomato-dark); }
-    footer {
-      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line);
-      font-size: 14px; color: var(--muted);
-    }
-    footer a { color: var(--tomato-dark); text-decoration: none; margin-right: 16px; }
-    footer a:hover { text-decoration: underline; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <span class="logo" aria-hidden="true">🍕</span>
-      <span class="brand">San Marco Pizza</span>
-    </header>
+  <header>
+    <span class="logo" aria-hidden="true">🍕</span>
+    <span class="brand"><a href="/">San Marco Pizza</a></span>
+    <a class="navlink" href="/" data-de="← Startseite" data-en="← Home">← Startseite</a>
+    <div class="langtoggle" role="group" aria-label="Language">
+      <button type="button" data-lang="de">DE</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
 
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: 11 September 2026</p>
+  <main class="page">
 
-    <p class="intro">This Privacy Policy explains what information San Marco Pizza's app and ordering website (together, "the app") collect, why, and your choices. The app is operated by San Marco Pizza ("we", "us").</p>
+  <!-- =============================== DEUTSCH =============================== -->
+  <div data-body="de">
+    <h1>Datenschutzerklärung</h1>
+    <p class="updated">Stand: 27. November 2026</p>
+    <p class="intro">Hier steht, welche Daten die San Marco Pizza App und die Browser-Version
+      <a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a> (zusammen „die App") speichern,
+      wozu, wer sie sieht und was du selbst entscheiden kannst. Die App ist ein Hobbyprojekt von San Marco Pizza, Mittelfeld („wir").</p>
 
     <section>
-      <h2>Information we collect</h2>
+      <h2>Welche Daten wir speichern</h2>
       <ul>
-        <li><strong>Email address</strong> — used to create and sign in to your account.</li>
-        <li><strong>Name</strong> — an optional display name you provide at signup or in your profile.</li>
-        <li><strong>Profile photo</strong> — an optional avatar you choose to upload.</li>
-        <li><strong>Order information</strong> — the pizzas you order, the chosen pickup slot, and order status, linked to your account.</li>
-        <li><strong>Push notification token</strong> — if you allow notifications, a device identifier we use to send order and Pizza Day alerts.</li>
+        <li><strong>Konto:</strong> E-Mail-Adresse und Passwort (nur verschlüsselt gespeichert), dazu optional dein Name und ein Profilfoto.</li>
+        <li><strong>Mitgliedschaften:</strong> welchen Pizzerien du beigetreten bist.</li>
+        <li><strong>Bestellungen:</strong> was du bestellt hast, Termin und Abholzeit, deine Notiz an die Pizzeria, Status und Zahlungsart.</li>
+        <li><strong>„Ich komme!":</strong> deine Zusage zu einem Termin und ob Name und Foto dabei für andere sichtbar sein sollen.</li>
+        <li><strong>Neuigkeiten:</strong> deine Emoji-Reaktionen auf Beiträge, bis wann du gelesen hast, welche Pizzerien du stummgeschaltet hast und Meldungen, die du abschickst (mit Grund).</li>
+        <li><strong>Einstellungen:</strong> deine Schalter für Push und E-Mail (neue Termine, Bestellstatus, Neuigkeiten).</li>
+        <li><strong>Push-Token:</strong> wenn du Mitteilungen erlaubst, eine Gerätekennung, damit wir dir Push-Nachrichten schicken können.</li>
+        <li><strong>Für Inhaber:innen zusätzlich:</strong> Speisekarte, Termine, Profil der Pizzeria (Texte, Fotos, Telefon, Adresse) und Neuigkeiten, die sie veröffentlichen.</li>
+      </ul>
+      <p>Wir nutzen keine Werbung, keine Analyse-Tools und kein Tracking über andere Apps oder Websites.</p>
+    </section>
+
+    <section>
+      <h2>Wozu</h2>
+      <p>Nur um die App zu betreiben: dich anzumelden, Bestellungen an die Pizzeria weiterzugeben und abzuwickeln,
+        dir deine Bestellungen zu zeigen und dich über Bestellungen, Termine und Neuigkeiten zu informieren –
+        so, wie du es in deinen Einstellungen festgelegt hast. Rechtsgrundlage ist die Nutzung der App, die du mit deinem Konto beginnst
+        (Art. 6 Abs. 1 lit. b DSGVO); Benachrichtigungen schicken wir nur mit deiner Einwilligung, die du jederzeit zurücknehmen kannst.</p>
+    </section>
+
+    <section>
+      <h2>Wer deine Daten sieht</h2>
+      <ul>
+        <li><strong>Deine Pizzeria</strong> sieht deinen Namen, deine E-Mail-Adresse, deine Bestellungen und Zusagen – sonst kann sie nicht für dich backen.</li>
+        <li><strong>Andere Mitglieder</strong> sehen deinen Namen und dein Foto nur, wenn du bei „Ich komme!" zusagst und das unter „Wer mich sehen kann" erlaubst. Reaktionen auf Beiträge zählen nur anonym.</li>
+        <li><strong>Wir</strong> sehen Daten nur, soweit es für Betrieb und Support nötig ist, und Meldungen zu Beiträgen, die per E-Mail an uns gehen.</li>
+      </ul>
+      <p>Wir verkaufen keine Daten und geben sie nicht für Werbung weiter.</p>
+    </section>
+
+    <section>
+      <h2>Dienstleister</h2>
+      <p>Für den Betrieb nutzen wir diese Anbieter, die Daten nur in unserem Auftrag verarbeiten:</p>
+      <ul>
+        <li><strong>Supabase</strong> – Datenbank, Anmeldung und Speicher für Fotos; Server in der EU (Irland).</li>
+        <li><strong>Resend</strong> – Versand von E-Mails (z. B. Bestellstatus, neue Termine, Neuigkeiten).</li>
+        <li><strong>Apple</strong> – Zustellung von Push-Mitteilungen auf dein iPhone.</li>
+        <li><strong>Cloudflare</strong> – Bereitstellung der Browser-Version.</li>
+        <li><strong>GitHub Pages</strong> – Bereitstellung dieser Website.</li>
+        <li><strong>Stripe</strong> – Kartenzahlung, wenn du so bezahlst (siehe unten).</li>
+      </ul>
+      <p>Einige dieser Anbieter sitzen in den USA; die Übermittlung erfolgt auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</p>
+    </section>
+
+    <section>
+      <h2>Bezahlung</h2>
+      <p>Zahlst du mit Apple Pay oder Karte, läuft die Zahlung direkt über <strong>Stripe</strong> an die jeweilige Pizzeria.
+        Wir und die Pizzeria sehen deine Kartennummer nie – Stripe verarbeitet sie nach eigener Datenschutzerklärung.
+        Wir erhalten nur, ob die Zahlung geklappt hat, den Betrag und eine Referenz zur Bestellung. Barzahlung läuft komplett ohne Stripe.</p>
+    </section>
+
+    <section>
+      <h2>Mitteilungen und E-Mails</h2>
+      <p>Push und E-Mail stellst du im Profil einzeln ein – für neue Termine, Bestellstatus und Neuigkeiten.
+        Neuigkeiten einer einzelnen Pizzeria kannst du stummschalten. Jede E-Mail enthält einen Abmelde-Link.
+        Push-Mitteilungen kannst du außerdem jederzeit in den iOS-Einstellungen abschalten.
+        Sagt eine Pizzeria einen Termin ab, für den du bestellt hast, bekommst du dazu immer eine E-Mail.</p>
+    </section>
+
+    <section>
+      <h2>Im Browser gespeichert</h2>
+      <p>Die Browser-Version speichert deine Anmeldung und deine Spracheinstellung im Speicher deines Browsers, damit du angemeldet bleibst.
+        Diese Website merkt sich nur deine Sprachwahl. Es gibt keine Werbe- oder Tracking-Cookies.</p>
+    </section>
+
+    <section>
+      <h2>Deine Rechte</h2>
+      <ul>
+        <li><strong>Daten herunterladen:</strong> Im Profil unter „Meine Daten herunterladen" bekommst du eine Kopie deines Profils, deiner Bestellungen und Zusagen.</li>
+        <li><strong>Ändern:</strong> Name, Foto, E-Mail und Passwort änderst du selbst im Profil.</li>
+        <li><strong>Löschen:</strong> Unter „Mein Profil → Konto löschen" löschst du dein Konto endgültig.</li>
+        <li>Du hast außerdem das Recht auf Auskunft, Berichtigung, Einschränkung, Widerspruch und Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Schreib uns einfach.</li>
       </ul>
     </section>
 
     <section>
-      <h2>How we use your information</h2>
-      <p>We use this information solely to operate the app: to authenticate you, to process and fulfil your pizza orders, to show your order history, and to send you notifications about your orders and upcoming Pizza Days. We do not use your data for advertising and we do not track you across other apps or websites.</p>
+      <h2>Wie lange wir Daten speichern</h2>
+      <p>Solange dein Konto besteht. Löschst du es, entfernen wir Profil, Name, Foto, Push-Token, Reaktionen und Zusagen und stornieren offene Bestellungen.
+        Vergangene Bestellungen bleiben für die Abrechnung der Pizzeria erhalten, sind aber nicht mehr mit dir verknüpft.</p>
     </section>
 
     <section>
-      <h2>How your information is stored and shared</h2>
-      <p>Your data is stored on our behalf by Supabase, our backend and database provider, which acts as our data processor. We use Resend to deliver transactional emails, such as order confirmations, on our behalf, and Stripe to process card payments where accepted (see Payments below). We do not sell your personal information or share it with third parties for their own marketing.</p>
+      <h2>Kinder</h2>
+      <p>Die App richtet sich nicht an Kinder unter 16 Jahren, und wir sammeln wissentlich keine Daten von ihnen.</p>
+    </section>
+
+    <section>
+      <h2>Kontakt</h2>
+      <p>Fragen zu deinen Daten? Schreib an <a href="mailto:sanmarcopizza@icloud.com">sanmarcopizza@icloud.com</a>.</p>
+    </section>
+  </div>
+
+  <!-- =============================== ENGLISH =============================== -->
+  <div data-body="en" hidden>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 27 November 2026</p>
+    <p class="intro">This page explains what data the San Marco Pizza app and its browser version
+      <a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a> (together, “the app”) store,
+      why, who sees it and what you control. The app is a hobby project run by San Marco Pizza, Mittelfeld (“we”, “us”).</p>
+
+    <section>
+      <h2>What we store</h2>
+      <ul>
+        <li><strong>Account:</strong> email address and password (stored only in encrypted form), plus an optional name and profile photo.</li>
+        <li><strong>Memberships:</strong> which pizzerias you have joined.</li>
+        <li><strong>Orders:</strong> what you ordered, the event and pick-up time, your note to the pizzeria, status and payment method.</li>
+        <li><strong>“I’m coming!”:</strong> your RSVP to an event and whether your name and photo may be shown to others.</li>
+        <li><strong>News:</strong> your emoji reactions to posts, how far you have read, which pizzerias you have muted, and reports you send (with the reason).</li>
+        <li><strong>Settings:</strong> your push and email switches (new events, order updates, news).</li>
+        <li><strong>Push token:</strong> if you allow notifications, a device identifier so we can send you push notifications.</li>
+        <li><strong>For pizzeria owners, also:</strong> menu, events, the pizzeria’s profile (texts, photos, phone, address) and the news they publish.</li>
+      </ul>
+      <p>We use no advertising, no analytics tools and no tracking across other apps or websites.</p>
+    </section>
+
+    <section>
+      <h2>Why</h2>
+      <p>Only to run the app: to sign you in, to pass your orders to the pizzeria and handle them, to show you your orders,
+        and to tell you about orders, events and news – the way you set it up in your settings. The legal basis is the use of the app
+        that you start by creating an account (Art. 6(1)(b) GDPR); we only send notifications with your consent, which you can withdraw at any time.</p>
+    </section>
+
+    <section>
+      <h2>Who sees your data</h2>
+      <ul>
+        <li><strong>Your pizzeria</strong> sees your name, email address, orders and RSVPs – otherwise it can’t bake for you.</li>
+        <li><strong>Other members</strong> see your name and photo only if you RSVP with “I’m coming!” and allow it under “Who can see me”. Reactions to posts are only counted anonymously.</li>
+        <li><strong>We</strong> see data only as far as needed for running the app and support, plus reports about posts, which reach us by email.</li>
+      </ul>
+      <p>We don’t sell data or share it for advertising.</p>
+    </section>
+
+    <section>
+      <h2>Service providers</h2>
+      <p>To run the app we use these providers, who process data only on our behalf:</p>
+      <ul>
+        <li><strong>Supabase</strong> – database, sign-in and photo storage; servers in the EU (Ireland).</li>
+        <li><strong>Resend</strong> – sending emails (e.g. order updates, new events, news).</li>
+        <li><strong>Apple</strong> – delivering push notifications to your iPhone.</li>
+        <li><strong>Cloudflare</strong> – hosting the browser version.</li>
+        <li><strong>GitHub Pages</strong> – hosting this website.</li>
+        <li><strong>Stripe</strong> – card payments, if you pay that way (see below).</li>
+      </ul>
+      <p>Some of these providers are based in the USA; transfers rely on the EU Standard Contractual Clauses or the EU-US Data Privacy Framework.</p>
     </section>
 
     <section>
       <h2>Payments</h2>
-      <p>If you choose to pay by card, your payment is processed directly by Stripe, Inc., our payment processor. We do not receive or store your full card number — Stripe handles your card details under its own privacy policy and PCI-compliant systems. We only receive confirmation that a payment succeeded or failed, and a reference we use to match it to your order.</p>
+      <p>If you pay with Apple Pay or card, the payment goes directly through <strong>Stripe</strong> to the pizzeria.
+        Neither we nor the pizzeria ever see your card number – Stripe handles it under its own privacy policy.
+        We only receive whether the payment succeeded, the amount and a reference to the order. Cash payments don’t involve Stripe at all.</p>
     </section>
 
     <section>
-      <h2>Notifications</h2>
-      <p>With your permission, the app registers for push notifications and stores a device token linked to your account, which we use to alert you when your order is ready for pickup and to announce upcoming Pizza Days. You can disable notifications at any time in the iOS Settings app.</p>
+      <h2>Notifications and emails</h2>
+      <p>You set push and email separately in your profile – for new events, order updates and news.
+        You can mute the news of a single pizzeria. Every email contains an unsubscribe link.
+        You can also turn off push notifications at any time in the iOS Settings app.
+        If a pizzeria cancels an event you ordered for, you always get an email about it.</p>
     </section>
 
     <section>
-      <h2>Deleting your account and data</h2>
-      <p>You can permanently delete your account at any time from My Profile → Delete My Account inside the app. This removes your profile, name, avatar, device token, and cancels any upcoming orders. Past order records are retained for sales and accounting purposes but are disassociated from your account. This action cannot be undone.</p>
+      <h2>Stored in your browser</h2>
+      <p>The browser version keeps your sign-in and language choice in your browser’s storage so you stay signed in.
+        This website only remembers your language choice. There are no advertising or tracking cookies.</p>
     </section>
 
     <section>
-      <h2>Data retention</h2>
-      <p>We retain your account and order information for as long as your account is active. When you delete your account, your personal data is removed, though anonymized order records may be retained as described above.</p>
+      <h2>Your rights</h2>
+      <ul>
+        <li><strong>Download your data:</strong> “Download My Data” in your profile gives you a copy of your profile, orders and RSVPs.</li>
+        <li><strong>Change it:</strong> you edit your name, photo, email and password yourself in your profile.</li>
+        <li><strong>Delete it:</strong> “My Profile → Delete Account” permanently deletes your account.</li>
+        <li>You also have the right to access, rectification, restriction, objection and to lodge a complaint with a data protection authority. Just write to us.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How long we keep data</h2>
+      <p>As long as your account exists. When you delete it, we remove your profile, name, photo, push token, reactions and RSVPs and cancel open orders.
+        Past orders are kept for the pizzeria’s accounting but are no longer linked to you.</p>
     </section>
 
     <section>
       <h2>Children</h2>
-      <p>The app is not directed to children under 18, and we do not knowingly collect personal information from them.</p>
+      <p>The app is not directed at children under 16, and we do not knowingly collect their data.</p>
     </section>
 
     <section>
-      <h2>Contact us</h2>
-      <p>If you have questions about this Privacy Policy or your data, contact us at <a href="mailto:sanmarcopizza@icloud.com">sanmarcopizza@icloud.com</a>.</p>
+      <h2>Contact</h2>
+      <p>Questions about your data? Write to <a href="mailto:sanmarcopizza@icloud.com">sanmarcopizza@icloud.com</a>.</p>
     </section>
-
-    <footer>
-      <a href="index.html">Home</a>
-      <a href="terms.html">Terms</a>
-      <a href="support.html">Support</a>
-    </footer>
   </div>
+
+  </main>
+
+  <footer>
+    <div>
+      <a href="/" data-de="Startseite" data-en="Home">Startseite</a>
+      <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms">Nutzungsbedingungen</a>
+      <a href="support.html" data-de="Support" data-en="Support">Support</a>
+    </div>
+    <div class="copy">© <span id="y"></span> San Marco Pizza · Mittelfeld</div>
+  </footer>
+
+  <script src="lang.js"></script>
 </body>
 </html>

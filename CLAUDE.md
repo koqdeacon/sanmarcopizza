@@ -5,18 +5,23 @@ minute. No build step, no framework. Domain via `CNAME`
 (`www.pizzasanmarco.org`; DNS in Cloudflare).
 
 ## Pages
-- `index.html` — landing page + walkthrough with screenshots from `shots/`
+- `index.html` — landing page: customers (web-app link in header, hero and
+  its own band), walkthrough with screenshots from `shots/`, and the green
+  "Für Bäcker:innen" section for new pizzerias
 - `anleitung.html` — full guide, customer and owner tabs (`#owner` deep link)
 - `privacy.html`, `terms.html`, `support.html` — linked from the App Store
   listing; keep them working
 - `reset.html`, `email-changed.html`, `index_email_confirmed.html`,
   `stripe-connect.html` — redirect/landing pages used by the apps and
   Supabase/Stripe flows; don't rename or remove
-- `style.css` — shared styles; `shots/README.md` — screenshot spec
+- `style.css` — shared styles; `lang.js` — DE/EN switch for index, privacy,
+  terms, support (anleitung.html has its own script with the tabs);
+  `shots/README.md` — screenshot spec
 
 ## Conventions
-- Bilingual DE/EN: translated elements carry `data-de` / `data-en` (HTML
-  entity-escaped, set via `innerHTML`); guide articles have
+- Bilingual DE/EN: short texts carry `data-de` / `data-en` (HTML
+  entity-escaped, set via `innerHTML` — write German closing quotes as
+  `&#8220;` there, a plain `"` ends the attribute); longer texts use
   `[data-body="de"]` / `[data-body="en"]` blocks. Add both languages for
   every new text.
 - Keep the guide's table of contents and article numbering in sync.
