@@ -284,3 +284,10 @@ footer .copy { margin-top: 14px; font-size: 13px; opacity: .8; }
 }
 @media (max-width: 560px) { .manual .kbd { white-space: normal; } }
 .manual article a { color: var(--tomato-dark); }
+/* Two owner screenshots side by side in the "So startest du" box. */
+.owner-shots { display: flex; gap: 20px; align-items: flex-start; }
+.owner-shots img { width: 200px; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 32px rgba(0,0,0,.22); }
+@media (max-width: 700px) {
+  .owner-shots { justify-content: center; }
+  .owner-shots img { width: calc(50% - 10px); max-width: 200px; }
+}
