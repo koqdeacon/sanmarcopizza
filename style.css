@@ -291,3 +291,8 @@ footer .copy { margin-top: 14px; font-size: 13px; opacity: .8; }
   .owner-shots { justify-content: center; }
   .owner-shots img { width: calc(50% - 10px); max-width: 200px; }
 }
+/* Android download page */
+.page .btn.solid { background: var(--tomato); color: #fff; }
+.page .btn.solid:hover { background: var(--tomato-dark); }
+.page ol.install { padding-left: 22px; margin-bottom: 28px; }
+.page ol.install li { margin-bottom: 10px; }
