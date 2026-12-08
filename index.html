@@ -4,23 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>San Marco Pizza – Mittelfeld</title>
-  <meta name="description" content="Frische Pizza und Backwaren von deiner Pizzeria vor Ort: vorbestellen, Abholzeit wählen, ohne Warten abholen – mit der iPhone-App oder im Browser.">
+  <meta name="description" content="Frische Pizza und Backwaren von deiner Pizzeria vor Ort: vorbestellen, Abholzeit wählen, ohne Warten abholen – mit der App für iPhone und Android oder im Browser. Du backst selbst? Starte deine eigene Pizzeria.">
   <meta name="theme-color" content="#C8402F">
   <meta name="apple-itunes-app" content="app-id=6788782534">
   <meta property="og:title" content="San Marco Pizza – Mittelfeld">
-  <meta property="og:description" content="Frische Pizza und Backwaren vorbestellen und ohne Warten abholen – mit der App oder im Browser.">
+  <meta property="og:description" content="Frische Pizza und Backwaren vorbestellen und ohne Warten abholen – für iPhone, Android und im Browser. Und wer selbst backt, startet hier seine eigene Pizzeria.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.pizzasanmarco.org/">
   <meta property="og:image" content="https://www.pizzasanmarco.org/shots/home.jpg">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261208">
 </head>
 <body>
   <header>
     <span class="logo" aria-hidden="true">🍕</span>
     <span class="brand"><a href="/">San Marco Pizza</a></span>
     <a class="navlink" href="anleitung.html" data-de="Anleitung" data-en="Guide">Anleitung</a>
-    <a class="navpill" href="https://bestellen.pizzasanmarco.org" data-de="Im Browser bestellen" data-en="Order in browser">Im Browser bestellen</a>
+    <a class="navlink" href="#pizzeria" data-de="Eigene Pizzeria" data-en="Your own pizzeria">Eigene Pizzeria</a>
+    <a class="navpill" href="#apps" data-de="App holen" data-en="Get the app">App holen</a>
     <div class="langtoggle" role="group" aria-label="Language">
       <button type="button" data-lang="de">DE</button>
       <button type="button" data-lang="en">EN</button>
@@ -31,19 +32,35 @@
     <div class="wrap">
       <p class="eyebrow" data-de="Pizza-Tage &amp; Backtage bei deiner Pizzeria" data-en="Pizza Days &amp; Bakers Days at your pizzeria">Pizza-Tage &amp; Backtage bei deiner Pizzeria</p>
       <h1 data-de="Frisch aus dem Ofen.&lt;br&gt;Ohne Warten abgeholt." data-en="Fresh from the oven.&lt;br&gt;Picked up without the wait.">Frisch aus dem Ofen.<br>Ohne Warten abgeholt.</h1>
-      <p data-de="Pizza und Backwaren vorbestellen, Abholzeit wählen und genau dann kommen, wenn alles fertig ist – mit der App oder direkt im Browser."
-         data-en="Pre-order pizza and baked goods, pick your time and come by exactly when it’s ready – in the app or right in your browser.">Pizza und Backwaren vorbestellen, Abholzeit wählen und genau dann kommen, wenn alles fertig ist – mit der App oder direkt im Browser.</p>
-      <div class="ctas">
-        <a class="btn" href="https://apps.apple.com/de/app/san-marco-pizza-mittelfeld/id6788782534" data-de="📱 Im App Store laden" data-en="📱 Download on the App Store">📱 Im App Store laden</a>
-        <a class="btn ghost" href="https://bestellen.pizzasanmarco.org" data-de="🌐 Im Browser bestellen" data-en="🌐 Order in your browser">🌐 Im Browser bestellen</a>
+      <p data-de="Pizza und Backwaren vorbestellen, Abholzeit wählen und genau dann kommen, wenn alles fertig ist – mit der App für iPhone und Android oder direkt im Browser."
+         data-en="Pre-order pizza and baked goods, pick your time and come by exactly when it’s ready – with the app for iPhone and Android or right in your browser.">Pizza und Backwaren vorbestellen, Abholzeit wählen und genau dann kommen, wenn alles fertig ist – mit der App für iPhone und Android oder direkt im Browser.</p>
+      <div class="ctas three" id="hero-ctas">
+        <a class="btn" data-platform="ios" href="https://apps.apple.com/de/app/san-marco-pizza-mittelfeld/id6788782534" data-de="📱 App für iPhone" data-en="📱 App for iPhone">📱 App für iPhone</a>
+        <a class="btn ghost" data-platform="android" href="android.html" data-de="🤖 App für Android" data-en="🤖 App for Android">🤖 App für Android</a>
+        <a class="btn ghost" data-platform="web" href="https://bestellen.pizzasanmarco.org" data-de="🌐 Im Browser bestellen" data-en="🌐 Order in your browser">🌐 Im Browser bestellen</a>
       </div>
-      <small data-de="iPhone-App kostenlos · Browser-Version für Android, Tablet &amp; Computer"
-             data-en="iPhone app free · browser version for Android, tablet &amp; computer">iPhone-App kostenlos · Browser-Version für Android, Tablet &amp; Computer</small>
+      <small data-de="Kostenlos · ein Konto für iPhone, Android, Tablet &amp; Computer"
+             data-en="Free · one account for iPhone, Android, tablet &amp; computer">Kostenlos · ein Konto für iPhone, Android, Tablet &amp; Computer</small>
     </div>
   </div>
 
   <div class="wrap">
-    <section>
+    <div class="split">
+      <a class="splitcard eat" href="#apps">
+        <span class="ic" aria-hidden="true">🍕</span>
+        <span class="kicker" data-de="Du hast Hunger?" data-en="Hungry?">Du hast Hunger?</span>
+        <strong data-de="Bei deiner Pizzeria vorbestellen" data-en="Pre-order from your pizzeria">Bei deiner Pizzeria vorbestellen</strong>
+        <span class="go" data-de="App holen →" data-en="Get the app →">App holen →</span>
+      </a>
+      <a class="splitcard bake" href="#pizzeria">
+        <span class="ic" aria-hidden="true">👩‍🍳</span>
+        <span class="kicker" data-de="Du backst selbst?" data-en="You bake yourself?">Du backst selbst?</span>
+        <strong data-de="Starte deine eigene Pizzeria oder Backstube" data-en="Start your own pizzeria or bakery">Starte deine eigene Pizzeria oder Backstube</strong>
+        <span class="go" data-de="Kostenlos starten →" data-en="Start for free →">Kostenlos starten →</span>
+      </a>
+    </div>
+
+    <section id="how">
       <h2 data-de="So funktioniert's" data-en="How it works">So funktioniert's</h2>
       <div class="steps">
         <div class="card">
@@ -97,14 +114,35 @@
       </div>
     </section>
 
-    <section>
-      <div class="webband">
-        <div class="ic" aria-hidden="true">🌐</div>
-        <h2 data-de="Kein iPhone? Kein Problem." data-en="No iPhone? No problem.">Kein iPhone? Kein Problem.</h2>
-        <p data-de="Bestell direkt im Browser – auf Android, Tablet oder Computer. Ohne Download, mit demselben Konto wie in der App."
-           data-en="Order right in your browser – on Android, tablet or computer. Nothing to install, same account as the app.">Bestell direkt im Browser – auf Android, Tablet oder Computer. Ohne Download, mit demselben Konto wie in der App.</p>
-        <a class="btn" href="https://bestellen.pizzasanmarco.org" data-de="Jetzt im Browser bestellen →" data-en="Order in your browser now →">Jetzt im Browser bestellen →</a>
-        <p class="url"><a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a></p>
+    <section id="apps">
+      <h2 data-de="Auf jedem Gerät dabei" data-en="On every device">Auf jedem Gerät dabei</h2>
+      <p class="sub" data-de="Ein Konto für alles – bestell, wo es dir am besten passt." data-en="One account for everything – order wherever suits you best.">Ein Konto für alles – bestell, wo es dir am besten passt.</p>
+      <div class="appgrid">
+        <div class="appcard" data-platform="ios">
+          <div class="ic" aria-hidden="true">📱</div>
+          <h3 data-de="iPhone &amp; iPad" data-en="iPhone &amp; iPad">iPhone &amp; iPad</h3>
+          <p data-de="Der volle Umfang: Push-Mitteilungen, Live-Status deiner Bestellung und – wo die Pizzeria es anbietet – Apple Pay und Karte."
+             data-en="The full package: push notifications, live order status and – where the pizzeria offers it – Apple Pay and card.">Der volle Umfang: Push-Mitteilungen, Live-Status deiner Bestellung und – wo die Pizzeria es anbietet – Apple Pay und Karte.</p>
+          <a class="btn solid" href="https://apps.apple.com/de/app/san-marco-pizza-mittelfeld/id6788782534" data-de="Im App Store laden" data-en="Download on the App Store">Im App Store laden</a>
+          <p class="fine" data-de="Kostenlos im App Store" data-en="Free on the App Store">Kostenlos im App Store</p>
+        </div>
+        <div class="appcard" data-platform="android">
+          <span class="badge" data-de="Neu" data-en="New">Neu</span>
+          <div class="ic" aria-hidden="true">🤖</div>
+          <h3 data-de="Android" data-en="Android">Android</h3>
+          <p data-de="Die eigene App für dein Android-Handy: mit einem Tipp auf dem Startbildschirm, ohne Browserleiste. Bezahlt wird bar, Neuigkeiten kommen per E-Mail."
+             data-en="Its own app for your Android phone: one tap from your home screen, no browser bar. You pay cash, news arrives by email.">Die eigene App für dein Android-Handy: mit einem Tipp auf dem Startbildschirm, ohne Browserleiste. Bezahlt wird bar, Neuigkeiten kommen per E-Mail.</p>
+          <a class="btn solid" href="android.html" data-de="Android-App laden" data-en="Get the Android app">Android-App laden</a>
+          <p class="fine" data-de="Kostenlos · ab Android 7" data-en="Free · Android 7+">Kostenlos · ab Android 7</p>
+        </div>
+        <div class="appcard" data-platform="web">
+          <div class="ic" aria-hidden="true">🌐</div>
+          <h3 data-de="Im Browser" data-en="In your browser">Im Browser</h3>
+          <p data-de="Ohne Installation auf jedem Handy, Tablet oder Computer – einfach öffnen, anmelden und bestellen. Bezahlt wird bar."
+             data-en="Nothing to install, on any phone, tablet or computer – just open, sign in and order. You pay cash.">Ohne Installation auf jedem Handy, Tablet oder Computer – einfach öffnen, anmelden und bestellen. Bezahlt wird bar.</p>
+          <a class="btn solid" href="https://bestellen.pizzasanmarco.org" data-de="Im Browser bestellen" data-en="Order in your browser">Im Browser bestellen</a>
+          <p class="fine"><a href="https://bestellen.pizzasanmarco.org">bestellen.pizzasanmarco.org</a></p>
+        </div>
       </div>
     </section>
   </div>
@@ -282,6 +320,12 @@
              data-en="A sales report per day with top sellers, printable baking slips and a cash reconciliation as PDF.">Umsatzbericht je Tag mit Top-Sellern, druckbare Backzettel und Kassenabgleich als PDF.</p></div>
       </div>
 
+      <ul class="ofacts">
+        <li data-de="💶 &lt;strong&gt;Kostenlos&lt;/strong&gt;, ohne Plattformgebühr – dein Umsatz bleibt deiner" data-en="💶 &lt;strong&gt;Free&lt;/strong&gt;, no platform fee – your takings stay yours">💶 <strong>Kostenlos</strong>, ohne Plattformgebühr – dein Umsatz bleibt deiner</li>
+        <li data-de="📲 Deine Kundschaft bestellt per &lt;strong&gt;iPhone, Android oder Browser&lt;/strong&gt;" data-en="📲 Your customers order on &lt;strong&gt;iPhone, Android or in the browser&lt;/strong&gt;">📲 Deine Kundschaft bestellt per <strong>iPhone, Android oder Browser</strong></li>
+        <li data-de="🧑‍🍳 Du verwaltest alles in der &lt;strong&gt;iPhone- oder iPad-App&lt;/strong&gt;" data-en="🧑‍🍳 You run everything from the &lt;strong&gt;iPhone or iPad app&lt;/strong&gt;">🧑‍🍳 Du verwaltest alles in der <strong>iPhone- oder iPad-App</strong></li>
+      </ul>
+
       <div class="owner-how">
         <div class="owner-shots">
           <img src="shots/bakingschedule.jpg" width="200" height="410" loading="lazy" data-de-alt="Backplan der Pizzeria" data-en-alt="The pizzeria’s baking schedule" alt="Backplan der Pizzeria">
@@ -295,7 +339,7 @@
             <li data-de="&lt;strong&gt;QR-Karten&lt;/strong&gt; ausdrucken und verteilen – deine Kundschaft scannt, tritt bei und bestellt." data-en="Print and hand out &lt;strong&gt;QR cards&lt;/strong&gt; – your customers scan, join and order."><strong>QR-Karten</strong> ausdrucken und verteilen – deine Kundschaft scannt, tritt bei und bestellt.</li>
           </ol>
           <div class="owner-ctas">
-            <a class="btn" href="mailto:sanmarcopizza@icloud.com?subject=Eigene%20Pizzeria%20starten" data-de="Eigene Pizzeria starten" data-en="Start your own pizzeria">Eigene Pizzeria starten</a>
+            <a class="btn" href="mailto:sanmarcopizza@icloud.com?subject=Eigene%20Pizzeria%20starten" data-de="Kostenlos eigene Pizzeria starten" data-en="Start your own pizzeria for free">Kostenlos eigene Pizzeria starten</a>
             <a class="textlink" href="anleitung.html#owner" data-de="Anleitung für Inhaber:innen →" data-en="Owner guide →">Anleitung für Inhaber:innen →</a>
           </div>
           <p class="fine" data-de="Ein Hobbyprojekt aus Mittelfeld – wir helfen dir gern beim Einrichten." data-en="A hobby project from Mittelfeld – we’re happy to help you set up.">Ein Hobbyprojekt aus Mittelfeld – wir helfen dir gern beim Einrichten.</p>
@@ -307,7 +351,9 @@
   <footer>
     <div>
       <a href="anleitung.html" data-de="Anleitung" data-en="Guide">Anleitung</a>
+      <a href="android.html" data-de="Android-App" data-en="Android app">Android-App</a>
       <a href="https://bestellen.pizzasanmarco.org" data-de="Im Browser bestellen" data-en="Order in browser">Im Browser bestellen</a>
+      <a href="#pizzeria" data-de="Eigene Pizzeria" data-en="Your own pizzeria">Eigene Pizzeria</a>
       <a href="privacy.html" data-de="Datenschutz" data-en="Privacy">Datenschutz</a>
       <a href="terms.html" data-de="Nutzungsbedingungen" data-en="Terms">Nutzungsbedingungen</a>
       <a href="support.html" data-de="Support" data-en="Support">Support</a>
@@ -316,5 +362,21 @@
   </footer>
 
   <script src="lang.js"></script>
+  <script>
+    // Put the visitor's own platform first: Android → Android app, iPhone/iPad → App Store.
+    (function () {
+      var ua = navigator.userAgent;
+      var p = /Android/i.test(ua) ? 'android'
+            : (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios' : null;
+      if (!p || p === 'ios') return;
+      var ctas = document.getElementById('hero-ctas');
+      ctas.querySelectorAll('.btn').forEach(function (b) {
+        b.classList.toggle('ghost', b.getAttribute('data-platform') !== p);
+      });
+      ctas.insertBefore(ctas.querySelector('[data-platform="' + p + '"]'), ctas.firstChild);
+      var grid = document.querySelector('.appgrid');
+      grid.insertBefore(grid.querySelector('[data-platform="' + p + '"]'), grid.firstChild);
+    })();
+  </script>
 </body>
 </html>
