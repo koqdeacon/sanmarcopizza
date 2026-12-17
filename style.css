@@ -344,3 +344,12 @@ footer .copy { margin-top: 14px; font-size: 13px; opacity: .8; }
   background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22);
   border-radius: 999px; padding: 8px 16px; font-size: 15px;
 }
+
+/* Owner section: who it's for + FAQ (2026-12-17) */
+.owho { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: -12px 0 32px; }
+.owho li { background: rgba(0,0,0,.16); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.ofaq { max-width: 720px; margin: 48px auto 0; }
+.ofaq h3 { font-size: 24px; text-align: center; margin-bottom: 16px; }
+.ofaq details { background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; margin-bottom: 10px; }
+.ofaq summary { cursor: pointer; padding: 14px 18px; font-weight: 600; font-size: 16px; list-style-position: inside; }
+.ofaq details p { padding: 0 18px 16px; font-size: 15px; opacity: .9; }
