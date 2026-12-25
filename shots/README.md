@@ -11,10 +11,10 @@ Prices are avoided or cropped where possible.
 | `menu.jpg` | Menu — pizzas with ingredients / allergens / cm sizes, **prices removed** (web app) | current (Dec 2026) |
 | `news.jpg` | A news post (cropped from the web-app home) | current (Dec 2026) |
 | `pizzeria.jpg` | Pizzeria profile — cover, About us, When we bake (web app) | current (Dec 2026) |
-| `postnews.jpg` | Owner: New Post form — next to `bakingschedule.jpg` in the owners box | current (Nov 2026) |
-| `myorders.jpg` | My Orders — Bakers Day group + the 4-dot progress rail | current |
+| `postnews.jpg` | Owner: New Post form — next to `bakingschedule.jpg` in the owners box | English, Nov 2026 — replace with a German capture |
+| `myorders.jpg` | Meine Bestellungen — upcoming Pizza Day order with the 4-dot progress rail (iOS 2.9.4, German, prices removed) | current (Dec 2026) |
 | `profile.jpg` | My Profile — placeholder e-mail (web app) | current (Dec 2026) |
-| `bakingschedule.jpg` | Owner: Baking Schedule (Queue view) — used only in `anleitung.html` | current |
+| `bakingschedule.jpg` | Owner: Backplan, queue with one batch of 2 (iOS 2.9.4, German, "Lena", prices removed) — owners box in `index.html` + `anleitung.html` | current (Dec 2026) |
 
 Web-app captures (Dec 2026): Playwright against the local web app as the
 demo customer, with the demo names swapped for neutral ones ("Pizzeria Sole",
