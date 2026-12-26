@@ -60,6 +60,16 @@
       </a>
     </div>
 
+    <section id="video" class="promo">
+      <h2 data-de="Die App in 18 Sekunden" data-en="The app in 18 seconds">Die App in 18 Sekunden</h2>
+      <div class="promo-video" data-body="de">
+        <video src="shots/promo-de.mp4" poster="shots/promo-de.jpg" width="360" height="640" muted loop playsinline preload="none" controls aria-label="Kurzvideo: so funktioniert die San Marco Pizza App"></video>
+      </div>
+      <div class="promo-video" data-body="en" hidden>
+        <video src="shots/promo-en.mp4" poster="shots/promo-en.jpg" width="360" height="640" muted loop playsinline preload="none" controls aria-label="Short video: how the San Marco Pizza app works"></video>
+      </div>
+    </section>
+
     <section id="how">
       <h2 data-de="So funktioniert's" data-en="How it works">So funktioniert's</h2>
       <div class="steps">
@@ -435,6 +445,21 @@
       ctas.insertBefore(ctas.querySelector('[data-platform="' + p + '"]'), ctas.firstChild);
       var grid = document.querySelector('.appgrid');
       grid.insertBefore(grid.querySelector('[data-platform="' + p + '"]'), grid.firstChild);
+    })();
+  </script>
+  <script>
+    /* Promo video: plays muted while on screen (visible language only), pauses when scrolled away. */
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && !v.closest('[hidden]')) { v.play().catch(function () {}); } else { v.pause(); }
+        });
+      }, { threshold: 0.5 });
+      document.querySelectorAll('.promo-video video').forEach(function (v) { io.observe(v); });
     })();
   </script>
 </body>
